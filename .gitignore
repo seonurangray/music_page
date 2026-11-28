@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.sites-runtime/
+.superpowers/
+test-results/
+playwright-report/
+.DS_Store
+assets/reference/
